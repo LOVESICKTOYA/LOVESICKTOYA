@@ -4,7 +4,7 @@
 <br>
 
 <!-- MAIN BANNER -->
-<img src="pjsk-project-sekai.gif" width="500">
+<img src="pjsk-project-sekai.gif" width="400">
 
 <br><br>
 
